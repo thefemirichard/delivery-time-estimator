@@ -6,6 +6,8 @@ training data, so keep every step in here (ideally inside one sklearn Pipeline).
 import pandas as pd
 
 TARGET = "time_taken"
+# Nigerian project data. While it is being collected, build and test on
+# "dataset/kaggle_reference.csv" (India, reference only) by changing this path.
 DATA_PATH = "dataset/data.csv"
 
 
@@ -17,7 +19,8 @@ def load_raw_data(path: str = DATA_PATH) -> pd.DataFrame:
 def clean_data(df: pd.DataFrame) -> pd.DataFrame:
     """Return a cleaned copy of the raw data.
 
-    TODO (see section 2 of the Model Guide):
+    TODO (see section 2 of the Model Guide). The steps below are for the Kaggle
+    reference file; adapt them to the Nigerian fields in dataset/source.md:
     - strip extra spaces; turn the text "NaN" into real missing values
     - convert age, ratings, multiple_deliveries to numbers
     - strip "(min) " from Time_taken(min) and convert to int

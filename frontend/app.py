@@ -1,3 +1,4 @@
+# NOTE: placeholder inputs follow the Kaggle (India) columns. Replace them with the Nigerian fields in dataset/source.md once the group agrees the final input list.
 """Streamlit app. Owner: Main Developer.
 
 Run from the repo root:  streamlit run frontend/app.py

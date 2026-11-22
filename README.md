@@ -1,12 +1,14 @@
 # Delivery Time Estimator
 
-Group 6 machine learning project (BU-COS325). A regression model that estimates how many minutes a food delivery will take, plus a small Streamlit app to try it.
+Group 6 machine learning project (BU-COS325). A regression model that estimates how many minutes a delivery will take in a Nigerian city, plus a small Streamlit app to try it.
+
+Data: the real project data is Nigerian data collected by the group (`dataset/data.csv`). The Kaggle Food Delivery Dataset (India) is a reference only, used to build the pipeline and compare. See `dataset/source.md`.
 
 ## Folder structure
 
 | Folder / file | What goes here |
 | --- | --- |
-| `dataset/` | `data.csv` and `source.md` (where the data came from, column meanings, limits) |
+| `dataset/` | `data.csv` (Nigerian data), `kaggle_reference.csv` (India, reference only), `source.md` (data plan, sources, column meanings, limits) |
 | `notebooks/` | `data_cleaning.ipynb`, `model_evaluation.ipynb` |
 | `src/` | `preprocessing.py`, `train_model.py`, `prediction.py` |
 | `models/` | `model.pkl`, the saved trained model |

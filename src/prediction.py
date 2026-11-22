@@ -13,7 +13,7 @@ def predict_delivery_time(inputs: dict, model=None) -> float:
     """Return the estimated minutes for one delivery.
 
     `inputs` maps feature names to values, e.g.
-    {"distance": 5.0, "traffic": "high", "weather": "sunny", ...}
+    {"distance_km": 5.0, "traffic": "high", "weather": "clear", ...}
     The keys must match the feature columns used in train_model.py.
     """
     model = model or load_model()

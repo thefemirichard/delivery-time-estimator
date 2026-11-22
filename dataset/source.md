@@ -18,25 +18,45 @@ Steps:
 4. Ask the lecturer to approve collected data (or the Kaggle file) as the project dataset.
 
 Open decisions (record the answer here once the group agrees):
-- City or cities covered: 
-- Definition of "time taken" (order placed to delivered? pickup to delivered?): 
-- Target number of rows: 
+- City covered: **Lagos** (zones: island, mainland, outer). Decided.
+- Definition of "time taken": **order placed to delivered, in minutes.** Decided.
+- Target number of rows: **minimum 100, aim for 150+.** Decided.
 
-## Nigerian data: fields to collect
+## Nigerian data: columns in `dataset/data.csv`
 
-| Field | Notes |
-| --- | --- |
-| City / area | e.g. Lagos Island, Mainland, Abuja Garki |
-| Distance (km) | Pickup to drop-off, from a maps app |
-| Go-slow traffic | Low / Medium / High / Standstill |
-| Weather | Clear, rain, harmattan haze, etc. |
-| Time of day | Hour the order was placed |
-| Day type | Weekday, weekend, public holiday |
-| Rider's vehicle | Bike, keke, car, bicycle |
-| Address type | Exact address or landmark-based |
-| Order size | Small, medium, large |
-| Extra drops | Other deliveries on the same trip |
-| **Time taken (min)** | **Target.** One definition, used by everyone. |
+Use exactly these column names (blank headers: `dataset/data_template.csv`).
+
+| Column | Meaning | Allowed values |
+| --- | --- | --- |
+| `distance_km` | Pickup to drop-off, from a maps app | 0.5 to 40 |
+| `zone` | Part of Lagos | island, mainland, outer |
+| `traffic` | Go-slow on the way | low, medium, high, standstill |
+| `weather` | Weather | clear, cloudy, rain, haze |
+| `order_hour` | Hour the order was placed | 0 to 23 |
+| `day_type` | Day of the order | weekday, weekend, holiday |
+| `vehicle` | Rider's vehicle | bike, keke, car, bicycle |
+| `address_type` | How the address was given | exact, landmark |
+| `order_size` | Size of the order | small, medium, large |
+| `extra_drops` | Other deliveries on the same trip | 0 to 3 |
+| **`time_taken`** | **Target: minutes from order placed to delivered** | 5 to 180 |
+
+Form questions and collection steps: `documentation/data_collection_form.md`.
+
+## Kaggle file to project columns (for the Preprocessing member)
+
+While Nigerian data is collected, clean the Kaggle file into the same column names so the pipeline works on both.
+
+| Project column | From Kaggle | How |
+| --- | --- | --- |
+| `distance_km` | restaurant and delivery latitude/longitude | Calculate with the haversine formula (after fixing bad coordinates) |
+| `traffic` | Road_traffic_density | low, medium, high; "Jam" becomes standstill |
+| `weather` | Weatherconditions | Strip "conditions "; map Sunny to clear, Cloudy to cloudy, Stormy to rain, Fog to haze; drop or map the rest (Windy, Sandstorms) to the closest value |
+| `order_hour` | Time_Orderd | Hour of the time |
+| `day_type` | Order_Date | weekday or weekend (Kaggle has no holiday) |
+| `vehicle` | Type_of_vehicle | motorcycle to bike, scooter to bike, bicycle to bicycle; drop electric scooter or map to bike |
+| `extra_drops` | multiple_deliveries | Number, same meaning |
+| `time_taken` | Time_taken(min) | Strip "(min) ", convert to int |
+| `zone`, `address_type`, `order_size` | none | Not in Kaggle: leave out when training on Kaggle |
 
 Ways to collect: group log of own orders, vendor or rider records (with permission), short survey, or clearly labelled simulated rows (say so in the report).
 

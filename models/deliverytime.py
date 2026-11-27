@@ -6,7 +6,7 @@ from sklearn.ensemble import RandomForestRegressor
 from sklearn.compose import ColumnTransformer
 from sklearn.preprocessing import OneHotEncoder
 from sklearn.pipeline import Pipeline
-from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
+from sklearn.metrics import mean_absolute_error, r2_score
 
 np.random.seed(42)
 
@@ -15,8 +15,8 @@ n = 1000
 data = pd.DataFrame({
    "Distance_km": np.random.uniform(1, 100, n),
    "Traffic": np.random.uniform(0, 1, n),
-   "Weather": np.random.choice(["Sunny", "Rainy", "Snowy", "Cloudy", "Clear"], n),
-   "Vehicle_Type": np.random.choice(["Bike", "Car", "Truck"], n),
+   "Weather": np.random.choice(["Sunny", "Rainy", "Cloudy", "Clear"], n),
+   "Vehicle_Type": np.random.choice(["Bike", "Car", "Truck", "Keke"], n),
    "Preparation_Time": np.random.uniform(5, 30, n),
    "Time of order": np.random.choice(["Morning", "Afternoon", "Evening", "Night"], n),
    "Time of day": np.random.choice(["Weekday", "Weekend", "Public holiday"], n),
@@ -38,16 +38,12 @@ weather_effect = data["Weather"].map({
 vehicle_effect = data["Vehicle_Type"].map({
     "Bike": 8,
     "Car": 3,
-    "Bycicle": 5,
+    "Bicycle": 5,
+    "Keke": 5,
     "Truck": 15,
     "Walking": 20
 })
 
-experience_effect = data["Experience"].map({
-    "Beginner": 0,
-    "Intermediate": 1,
-    "Expert": 2,
-})
 
 data["Delivery_Time"] = (
     12
@@ -56,7 +52,6 @@ data["Delivery_Time"] = (
     + weather_effect
     + vehicle_effect
     + data["Preparation_Time"] * 0.8
-    + experience_effect * 0.5
     + np.random.normal(0, 3, n)
 )
 
@@ -65,7 +60,14 @@ y = data["Delivery_Time"]
 
 numerical = ["Distance_km", "Traffic", "Preparation_Time", "Time of delivery"]
 
-categorical = ["Weather", "Vehicle_Type", "Time of order", "Time of day", "size of order", "Experience"]
+categorical = [
+    "Weather",
+    "Vehicle_Type",
+    "Time of order",
+    "Time of day",
+    "size of order",
+    "Experience",
+]
 
 preprocessor = ColumnTransformer([
     ("categorical", OneHotEncoder(handle_unknown="ignore"), categorical),
@@ -94,6 +96,8 @@ print("\nDELIVERY TIME ESTIMATOR")
 print("------------------------")
 
 distance = float(input("Enter the delivery distance (km): "))
+if distance < 0:
+    raise ValueError("Delivery distance cannot be negative.")
 
 traffic_label = input(
     "Enter the traffic condition between (LOW, MEDIUM, HIGH): "
@@ -103,15 +107,31 @@ if traffic_label not in traffic_values:
     raise ValueError("Traffic condition must be LOW, MEDIUM, or HIGH.")
 traffic = traffic_values[traffic_label]
 
-weather = input("Enter the weather condition (Sunny, Rainy, Snowy, Cloudy, Clear): ").capitalize()
+weather = input(
+    "Enter the weather condition (Sunny, Rainy, Snowy, Cloudy, Clear): "
+).strip().capitalize()
+valid_weather = {"Sunny", "Rainy", "Snowy", "Cloudy", "Clear"}
+if weather not in valid_weather:
+    raise ValueError("Weather condition is not valid.")
 
-vehicle = input("Enter the vehicle type (Bike, Car, Truck, Bycicle, Walking): ").capitalize()
+vehicle = input(
+    "Enter the vehicle type (Bike, Car, Truck, Bicycle, Walking, Keke): "
+).strip().capitalize()
+valid_vehicles = {"Bike", "Car", "Truck", "Bicycle", "Walking", "Keke"}
+if vehicle not in valid_vehicles:
+    raise ValueError("Vehicle type is not valid.")
 
-experience = input("Enter the experience level of the delivery person (Beginner, Intermediate, Expert): ").capitalize()
+time_of_order = input(
+    "Enter the time of order (Morning, Afternoon, Evening, Night): "
+).strip().capitalize()
+valid_order_times = {"Morning", "Afternoon", "Evening",}
+if time_of_order not in valid_order_times:
+    raise ValueError("Time of order is not valid.")
 
-time_of_order = input("Enter the time of order (Morning, Afternoon, Evening, Night): ").capitalize()
+preparation = int(input("Enter the preparation time (minutes): "))
+if preparation < 0:
+    raise ValueError("Preparation time cannot be negative.")
 
-preparation = int( input("Enter the preparation time (minutes): ") )
 new_delivery = pd.DataFrame([{
     "Distance_km": distance,
     "Traffic": traffic,
@@ -119,10 +139,10 @@ new_delivery = pd.DataFrame([{
     "Vehicle_Type": vehicle,
     "Preparation_Time": preparation,
     "Time of delivery": data["Time of delivery"].mean(),
-    "Experience": experience,
     "Time of order": time_of_order,
     "Time of day": "Weekday",
-    "size of order": "Medium"
+    "size of order": "Medium",
+    "Experience": "Intermediate",
 }])
 print("TRAINING COLUMNS:")
 print(x.columns.tolist())

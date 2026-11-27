@@ -1,0 +1,42 @@
+Timestamp,Where was the delivery?,Distance_km,How was the go-slow on the way?,How was the weather?,Order_hour,"Was it a weekday, weekend or public holiday?",What did the rider use?,Was the address exact or a landmark?,How big was the order?,"How many other deliveries did the rider make on that trip? (0 to 3, ""not sure"" counts as 0)",Delivery_minutes
+2026/11/23 11:53:14 PM GMT+1,Mainland,13.0,Medium,Clear,20.0,Weekday,Bike,Exact,Small,0.0,108.0
+2026/11/24 8:52:00 AM GMT+1,Island,40.0,Medium,Clear,12.0,Weekend,Bike,lekki,Small,,18.0
+2026/11/24 9:02:11 AM GMT+1,Island,4000.0,Medium,Cloudy,0.0,Weekend,Car,Exact,Large,2.0,72.0
+2026/11/24 9:22:41 AM GMT+1,Island,125.0,High,Cloudy,13.0,Weekday,Bike,Yes,Large,0.0,45.0
+2026/11/24 3:50:22 PM GMT+1,Island,60.0,High,Clear,14.0,Weekday,Bike,Exact,Small,0.0,45.0
+2026/11/24 6:24:29 PM GMT+1,Island,5.0,Medium,Clear,5.0,Weekend,Bike,Yes,Medium,0.0,360.0
+2026/11/24 6:25:27 PM GMT+1,Mainland,13.0,Medium,Clear,,Weekend,Bike,Exact ,Small,0.0,360.0
+2026/11/24 8:14:50 PM GMT+1,Island,2.5,Low,Clear,19.0,Weekday,Bike,Yes,Small,0.0,30.0
+2026/11/24 9:46:44 PM GMT+1,Mainland,20.0,Medium,Clear,,Weekend,Bike,exact ,Small,0.0,
+2026/11/24 9:52:48 PM GMT+1,Island,65.0,Medium,Cloudy,15.0,Weekday,Bike,VI,Small,0.0,240.0
+2026/11/25 3:24:26 AM GMT+1,Mainland,6.5,Medium,Clear,,Weekday,Bike,Exact,Medium,0.0,2150.0
+2026/11/25 7:42:20 AM GMT+1,Island,1042.0,High,Cloudy,10.0,Public Holiday,Bike,Ajah,Medium,0.0,90.0
+2026/11/25 8:50:33 AM GMT+1,Outskirt,1.2,Medium,Clear,16.0,Weekday,Bike,"Rainbow College, Mana, Asese",Medium,0.0,12.0
+2026/11/25 10:32:44 AM GMT+1,Island,1.6,Low,Clear,,Weekday,Bike,Exact,Medium,2.0,35.0
+2026/11/25 10:38:00 AM GMT+1,Mainland,10.0,Medium,Clear,13.0,Weekday,Bike,Ikeja,Medium,2.0,20.0
+2026/11/25 10:51:56 AM GMT+1,Mainland,16.5,Medium,Clear,10.0,Weekday,Bike,Exact,Small,0.0,2.0
+2026/11/25 10:53:26 AM GMT+1,Mainland,3.8,Low,Clear,,Weekday,Bike,Exact,Small,0.0,30.0
+2026/11/25 10:55:48 AM GMT+1,Mainland,12.0,High,Cloudy,14.0,Weekday,Bike,Exactaddress,Small,1.0,75.0
+2026/11/25 10:59:00 AM GMT+1,Outskirt,2.0,Low,Clear,16.0,Weekday,Keke,Exact,Small,0.0,30.0
+2026/11/25 11:01:02 AM GMT+1,Outskirt,65.0,High,Cloudy,7.0,Weekday,Bike,Landmark,Medium,0.0,300.0
+2026/11/25 11:01:49 AM GMT+1,Mainland,1500.0,Medium,Rain,,Weekend,Bike,12 Raymond Opara Crescent ,Medium,0.0,32.0
+2026/11/25 11:05:23 AM GMT+1,Mainland,116.0,Medium,Clear,23.0,Weekday,Bike,Exact,Medium,0.0,2880.0
+2026/11/25 11:07:02 AM GMT+1,Island,4.0,Medium,Clear,,Weekday,Bike,Exact address ,Medium,,360.0
+2026/11/25 11:07:52 AM GMT+1,Island,40.4,Medium,Clear,,Weekday,Bike,Exact,Medium,0.0,
+2026/11/25 11:08:24 AM GMT+1,Island,12.0,Low,Clear,17.0,Weekend,Bike,Exact,Small,0.0,90.0
+2026/11/25 11:27:38 AM GMT+1,Island,120.0,Medium,Cloudy,10.0,Weekday,Bike,Exact,Medium,2.0,60.0
+2026/11/25 11:48:47 AM GMT+1,Mainland,30.0,Medium,Cloudy,2.0,Weekday,Bike,Exact,Medium,0.0,46.0
+2026/11/25 2:00:43 PM GMT+1,Mainland,23.0,Medium,Clear,10.0,Weekday,Bike,Exact,Small,3.0,60.0
+2026/11/25 4:18:42 PM GMT+1,Island,36.0,Medium,Cloudy,15.0,Weekend,Bike,Yes,Small,0.0,480.0
+2026/11/25 4:53:26 PM GMT+1,Mainland,13.1,Medium,Clear,3.0,Weekday,Bike,Exact,Small,0.0,150.0
+2026/11/25 5:46:48 PM GMT+1,Island,3.4,Medium,Cloudy,,Weekend,Bike,Exact,Small,0.0,30.0
+2026/11/25 6:08:17 PM GMT+1,Island,45.0,Medium,Cloudy,17.0,Weekday,Bike,Lamdmark,Medium,0.0,60.0
+2026/11/25 7:48:48 PM GMT+1,Mainland,50.0,Medium,Cloudy,7.0,Weekend,Bike,Exact ,Small,0.0,
+2026/11/25 8:14:16 PM GMT+1,Mainland,,High,Clear,12.0,Weekend,Bike,Landmark ,Small,1.0,19.0
+2026/11/25 9:42:40 PM GMT+1,Mainland,3.2,Medium,Cloudy,,Weekday,Bicycle,Exact,Medium,0.0,180.0
+2026/11/25 10:15:38 PM GMT+1,Mainland,25.0,Low,Clear,,Weekday,Car,Exact address,Small,3.0,30.0
+2026/11/25 10:21:55 PM GMT+1,Mainland,,Medium,Clear,1.0,Weekday,Bicycle,No,Medium,0.0,
+2026/11/25 11:22:29 PM GMT+1,Island,,High,Cloudy,,Weekday,Bike,"Exact address, with landmark for easy location",Small,,
+2026/11/26 7:58:33 AM GMT+1,Mainland,5.0,Low,Clear,2.0,Weekday,Bike,Address,Medium,0.0,40.0
+2026/11/26 8:15:59 PM GMT+1,Mainland,9.6,Medium,Clear,9.0,Weekend,Car,Exact,Medium,0.0,48.0
+2026/11/26 8:33:08 PM GMT+1,Mainland,9.4,Medium,Clear,23.0,Weekend,Bike,"Mende, Maryland",Medium,0.0,45.0

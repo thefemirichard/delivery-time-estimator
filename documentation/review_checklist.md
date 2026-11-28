@@ -4,7 +4,7 @@ Owner: Review & Completion Checker. Tick a row only after opening the file and c
 
 | Role | Deliverable | Location | Done | Notes |
 | --- | --- | --- | --- | --- |
-| Scoping & Requirements | Requirements | `documentation/requirements.md` | [x ] | |
+| Scoping & Requirements | Requirements | `documentation/requirements.md` | - [x] | |
 | Scoping & Requirements | Problem statement | `documentation/problem_statement.md` | [ x] | |
 | Scoping & Requirements | System scope | `documentation/system_scope.md` | [x ] | |
 | Dataset Collection | Dataset | `dataset/data.csv` | [x ] | |

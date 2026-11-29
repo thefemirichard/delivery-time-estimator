@@ -19,16 +19,15 @@ def load_raw_data(path: str = DATA_PATH) -> pd.DataFrame:
 def clean_data(df: pd.DataFrame) -> pd.DataFrame:
     """Return a cleaned copy of the raw data.
 
-    TODO (see section 2 of the Model Guide). The steps below are for the Kaggle
-    reference file; adapt them to the Nigerian fields in dataset/source.md:
+    TODO (see section 2 of the Model Guide). Output columns must match the final list in documentation/system_scope.md; the Kaggle mapping is in dataset/source.md. Steps for the Kaggle file:
     - strip extra spaces; turn the text "NaN" into real missing values
     - convert age, ratings, multiple_deliveries to numbers
     - strip "(min) " from Time_taken(min) and convert to int
     - strip "conditions " from Weatherconditions
     - remove impossible rows (e.g. rating of 6) and fix bad coordinates
-    - create distance (from the 4 coordinate columns), day of week,
-      time of day and pickup wait
-    - rename columns to short lower-case names (target must be `time_taken`)
+    - create distance_km (from the 4 coordinate columns), day_type, order_hour
+    - do NOT use pickup wait or rider rating (not known at order time: leakage)
+    - rename columns to the project names (target must be `time_taken`)
     """
     raise NotImplementedError("Preprocessing member: implement clean_data")
 

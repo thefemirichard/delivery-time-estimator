@@ -13,17 +13,61 @@ The project predicts delivery time in Lagos. Real per-delivery data is not publi
 
 **Version 1 (the deployed app) is trained and tested only on simulated data.** The real survey is a small pilot sample and was not used to train the model. All scores in the report describe how well the model fits the simulated data, not real Lagos deliveries.
 
-## Files in this folder
+Open decisions (record the answer here once the group agrees):
+- City covered: **Lagos** (zones: island, mainland, outer). Decided.
+- Definition of "time taken": **order placed to delivered, in minutes.** Decided.
+- Target number of rows: **minimum 100, aim for 150+.** Decided.
 
-| File | Rows | What it is |
+## Nigerian data: columns in `dataset/data.csv`
+
+Use exactly these column names (blank headers: `dataset/data_template.csv`).
+
+| Column | Meaning | Allowed values |
 | --- | --- | --- |
-| `datasetdata.csv` | 41 | Raw Google Form export, untouched. Free-text answers, so it is messy. |
-| `processed_dataset.csv` | 41 | Survey data after `processing.py`: column names shortened, text converted to numbers. **Impossible values are kept** (see Known issues). |
-| `processed_update_delivery.csv` | 260 | Simulated records in the survey's column layout. Its `Timestamp` values (1 Oct to 27 Nov 2026) are generated; the form only opened on 23 Nov. |
-| `processing.py` | | Script that turns the raw survey export into `processed_dataset.csv`. Run it from inside `dataset/`. |
-| `data_template.csv` | 0 | Blank file with the survey's final column names |
+| `distance_km` | Pickup to drop-off, from a maps app | 0.5 to 40 |
+| `zone` | Part of Lagos | island, mainland, outer |
+| `traffic` | Go-slow on the way | low, medium, high, standstill |
+| `weather` | Weather | clear, cloudy, rain, haze |
+| `order_hour` | Hour the order was placed | 0 to 23 |
+| `day_type` | Day of the order | weekday, weekend, holiday |
+| `vehicle` | Rider's vehicle | bike, keke, car, bicycle |
+| `address_type` | How the address was given | exact, landmark |
+| `order_size` | Size of the order | small, medium, large |
+| `extra_drops` | Other deliveries on the same trip | 0 to 3 |
+| **`time_taken`** | **Target: minutes from order placed to delivered** | 5 to 180 |
 
-**File the deployed model trained on:** `frontend/group6-delivery-estimator/dataset/data.csv` (260 simulated rows with pickup area, drop-off area, distance, time of day, traffic, vehicle, ride time and preparation time). It has its own notes in `frontend/group6-delivery-estimator/dataset/source.md`.
+Form questions and collection steps: `documentation/data_collection_form.md`.
+
+## Kaggle file to project columns (for the Preprocessing member)
+
+While Nigerian data is collected, clean the Kaggle file into the same column names so the pipeline works on both.
+
+| Project column | From Kaggle | How |
+| --- | --- | --- |
+| `distance_km` | restaurant and delivery latitude/longitude | Calculate with the haversine formula (after fixing bad coordinates) |
+| `traffic` | Road_traffic_density | low, medium, high; "Jam" becomes standstill |
+| `weather` | Weatherconditions | Strip "conditions "; map Sunny to clear, Cloudy to cloudy, Stormy to rain, Fog to haze; drop or map the rest (Windy, Sandstorms) to the closest value |
+| `order_hour` | Time_Orderd | Hour of the time |
+| `day_type` | Order_Date | weekday or weekend (Kaggle has no holiday) |
+| `vehicle` | Type_of_vehicle | motorcycle to bike, scooter to bike, bicycle to bicycle; drop electric scooter or map to bike |
+| `extra_drops` | multiple_deliveries | Number, same meaning |
+| `time_taken` | Time_taken(min) | Strip "(min) ", convert to int |
+| `zone`, `address_type`, `order_size` | none | Not in Kaggle: leave out when training on Kaggle |
+
+Ways to collect: group log of own orders, vendor or rider records (with permission), short survey, or clearly labelled simulated rows (say so in the report).
+
+Data rules:
+- No names, phone numbers or home addresses.
+- Get permission before using anyone's records.
+- Everyone uses the same clock and the same definition of time taken.
+- Expect small data (hundreds of rows), so use cross-validation.
+
+| Field | Value (Nigerian data) |
+| --- | --- |
+| Collection method | |
+| Date collected | |
+| Rows / columns | |
+| Permission / approval | |
 
 ## Real survey data
 

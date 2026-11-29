@@ -22,7 +22,7 @@ except FileNotFoundError as e:
     st.stop()
 
 st.title("Delivery Time Estimator")
-st.caption(f"Lagos delivery estimator · model: {meta['best_model']} · trained on {meta[208]} simulated routes")
+st.caption(f"Lagos delivery estimator · model: {meta['best_model']} · trained on {meta['n_train']} simulated routes")
 
 c1, c2 = st.columns(2)
 pickup = c1.selectbox("Pickup area", meta["pickup_areas"])

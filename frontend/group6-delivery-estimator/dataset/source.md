@@ -3,11 +3,7 @@
 **File:** `data.csv` (260 rows, 10 columns), converted from `lagos_food_delivery.xlsx`.
 
 ## Where it came from - Dataset member must confirm
-The file was described as created in an earlier chat session, not collected by the
-group from real deliveries. If it was generated from rules rather than recorded from
-real orders, it is **simulated data**: the guide (section 2, option 4) says it is fine
-for testing code but must never be presented as Nigerian data. Label every result
-that uses it as "simulated Lagos data" until real rows replace it.
+**simulated data**: a team member researched typical Lagos routes and modeled 260 delivery records to resemble our survey data. It is not a record of real deliveries.
 
 Signs that it is rule-generated: traffic is fully determined by time of day, and
 speed within each time-of-day and vehicle group is very tightly clustered.

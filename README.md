@@ -1,5 +1,7 @@
 # Delivery Time Estimator
 
+**Live app:** https://delivery-time-estimator.streamlit.app/
+
 Group 6 machine learning project (BU-COS325). A regression model that estimates how many minutes a delivery will take in a Nigerian city, plus a small Streamlit app to try it.
 
 Data: the real project data is Nigerian data collected by the group (`dataset/data.csv`). The Kaggle Food Delivery Dataset (India) is a reference only, used to build the pipeline and compare. See `dataset/source.md`.

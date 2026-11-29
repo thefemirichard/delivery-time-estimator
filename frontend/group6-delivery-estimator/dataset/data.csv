@@ -1,0 +1,261 @@
+order_id,pickup_area,dropoff_area,distance_km,time_of_day,traffic,vehicle,ride_time_min,restaurant_prep_min,total_delivery_time_min
+LG1001,Oshodi,Ikeja,8.5,Evening rush,Heavy,Motorbike,32,20,52
+LG1002,Surulere,Mushin,5.0,Late night,Light,Motorbike,10,25,35
+LG1003,Ikeja GRA,Maryland,5.3,Morning off-peak,Light,Motorbike,11,23,34
+LG1004,Yaba,Ikeja,11.6,Evening rush,Heavy,Motorbike,54,25,79
+LG1005,Surulere,Mushin,4.7,Evening rush,Heavy,Motorbike,18,14,32
+LG1006,Ikeja,Ogba,6.7,Evening rush,Heavy,Car,48,11,59
+LG1007,Apapa,Lagos Island,9.4,Late night,Light,Motorbike,16,11,27
+LG1008,Victoria Island,Ikoyi,6.1,Morning off-peak,Light,Motorbike,12,23,35
+LG1009,Ikeja GRA,Maryland,4.9,Late night,Light,Car,14,10,24
+LG1010,Maryland,Ojota,4.3,Evening rush,Heavy,Motorbike,17,11,28
+LG1011,Apapa,Lagos Island,9.7,Midday,Moderate,Car,43,12,55
+LG1012,Gbagada,Yaba,7.9,Morning off-peak,Light,Motorbike,18,19,37
+LG1013,Surulere,Mushin,5.4,Morning off-peak,Light,Motorbike,12,13,25
+LG1014,Ikeja,Allen Avenue,2.8,Evening rush,Heavy,Motorbike,12,13,25
+LG1015,Yaba,Surulere,6.8,Evening rush,Heavy,Car,43,13,56
+LG1016,Yaba,Ikeja,11.4,Late night,Light,Motorbike,21,15,36
+LG1017,Maryland,Ojota,4.8,Midday,Moderate,Motorbike,12,20,32
+LG1018,Festac,Satellite Town,7.6,Morning off-peak,Light,Motorbike,19,15,34
+LG1019,Ikeja GRA,Maryland,5.5,Evening rush,Heavy,Motorbike,25,25,50
+LG1020,Ikeja,Ogba,5.8,Evening rush,Heavy,Car,35,25,60
+LG1021,Victoria Island,Ikoyi,5.4,Late night,Light,Motorbike,11,19,30
+LG1022,Lekki Phase 1,Ajah,18.4,Midday,Moderate,Motorbike,48,11,59
+LG1023,Ajah,Sangotedo,5.7,Morning off-peak,Light,Motorbike,12,11,23
+LG1024,Lekki Phase 1,Victoria Island,13.2,Morning off-peak,Light,Motorbike,27,10,37
+LG1025,Victoria Island,Ikoyi,6.1,Morning off-peak,Light,Motorbike,13,24,37
+LG1026,Victoria Island,Lekki Phase 1,14.0,Evening rush,Heavy,Car,87,24,111
+LG1027,Maryland,Ojota,4.4,Midday,Moderate,Motorbike,11,10,21
+LG1028,Maryland,Ojota,4.4,Midday,Moderate,Motorbike,13,22,35
+LG1029,Oshodi,Ikeja,7.9,Midday,Moderate,Motorbike,22,11,33
+LG1030,Lekki Phase 1,Victoria Island,13.0,Late night,Light,Motorbike,23,14,37
+LG1031,Ikoyi,Lagos Island,6.3,Late night,Light,Car,19,22,41
+LG1032,Gbagada,Yaba,8.4,Morning off-peak,Light,Motorbike,18,25,43
+LG1033,Ikoyi,Lagos Island,6.5,Midday,Moderate,Motorbike,19,17,36
+LG1034,Ajah,Sangotedo,6.4,Morning off-peak,Light,Motorbike,13,15,28
+LG1035,Festac,Satellite Town,7.1,Late night,Light,Motorbike,13,13,26
+LG1036,Apapa,Lagos Island,10.1,Morning off-peak,Light,Car,35,17,52
+LG1037,Surulere,Mushin,5.5,Morning off-peak,Light,Motorbike,11,23,34
+LG1038,Victoria Island,Lekki Phase 1,16.6,Evening rush,Heavy,Motorbike,75,11,86
+LG1039,Magodo,Ikeja,10.0,Morning off-peak,Light,Motorbike,21,20,41
+LG1040,Lekki Phase 1,Victoria Island,13.2,Morning off-peak,Light,Motorbike,26,18,44
+LG1041,Oshodi,Ikeja,7.9,Morning off-peak,Light,Motorbike,16,10,26
+LG1042,Maryland,Ojota,4.4,Morning off-peak,Light,Motorbike,10,14,24
+LG1043,Victoria Island,Ikoyi,5.1,Evening rush,Heavy,Motorbike,22,11,33
+LG1044,Maryland,Ojota,4.8,Morning off-peak,Light,Motorbike,10,24,34
+LG1045,Gbagada,Yaba,8.9,Midday,Moderate,Motorbike,23,23,46
+LG1046,Apapa,Lagos Island,10.1,Midday,Moderate,Motorbike,29,23,52
+LG1047,Festac,Satellite Town,7.6,Late night,Light,Car,21,15,36
+LG1048,Ikeja GRA,Maryland,4.7,Late night,Light,Car,14,14,28
+LG1049,Ikoyi,Lagos Island,6.1,Late night,Light,Motorbike,10,20,30
+LG1050,Ikeja GRA,Maryland,4.7,Morning off-peak,Light,Motorbike,10,10,20
+LG1051,Yaba,Surulere,6.8,Midday,Moderate,Motorbike,20,10,30
+LG1052,Ikoyi,Lagos Island,6.3,Late night,Light,Car,19,23,42
+LG1053,Chevron,Lekki Phase 1,7.0,Late night,Light,Motorbike,12,17,29
+LG1054,Yaba,Surulere,6.9,Morning off-peak,Light,Motorbike,16,24,40
+LG1055,Yaba,Surulere,6.5,Late night,Light,Motorbike,12,23,35
+LG1056,Chevron,Lekki Phase 1,6.5,Evening rush,Heavy,Motorbike,29,14,43
+LG1057,Lekki Phase 1,Victoria Island,14.3,Late night,Light,Motorbike,27,24,51
+LG1058,Oshodi,Ikeja,7.7,Late night,Light,Motorbike,14,18,32
+LG1059,Ajah,Sangotedo,6.7,Late night,Light,Motorbike,12,25,37
+LG1060,Festac,Satellite Town,7.1,Midday,Moderate,Motorbike,18,14,32
+LG1061,Egbeda,Ikotun,6.0,Evening rush,Heavy,Motorbike,23,12,35
+LG1062,Apapa,Lagos Island,10.7,Midday,Moderate,Motorbike,26,25,51
+LG1063,Festac,Satellite Town,7.0,Evening rush,Heavy,Motorbike,32,21,53
+LG1064,Ojodu Berger,Ikeja,9.8,Morning off-peak,Light,Motorbike,20,20,40
+LG1065,Victoria Island,Ikoyi,6.1,Midday,Moderate,Car,27,22,49
+LG1066,Ikeja GRA,Maryland,4.9,Morning off-peak,Light,Motorbike,12,12,24
+LG1067,Banana Island,Ikoyi,4.1,Morning off-peak,Light,Motorbike,8,14,22
+LG1068,Ikorodu,Ojota,24.4,Evening rush,Heavy,Motorbike,100,15,115
+LG1069,Maryland,Ojota,4.2,Morning off-peak,Light,Motorbike,10,12,22
+LG1070,Badagry,Festac,26.2,Morning off-peak,Light,Motorbike,56,14,70
+LG1071,Egbeda,Ikotun,5.8,Evening rush,Heavy,Motorbike,23,18,41
+LG1072,Egbeda,Ikotun,6.5,Morning off-peak,Light,Car,23,11,34
+LG1073,Surulere,Mushin,5.3,Evening rush,Heavy,Car,33,23,56
+LG1074,Ajah,Sangotedo,5.6,Morning off-peak,Light,Motorbike,11,14,25
+LG1075,Ikorodu,Ojota,24.1,Midday,Moderate,Motorbike,62,18,80
+LG1076,Ajah,Sangotedo,6.5,Midday,Moderate,Motorbike,18,10,28
+LG1077,Ikeja,Ogba,5.9,Midday,Moderate,Motorbike,17,22,39
+LG1078,Isolo,Oshodi,7.6,Midday,Moderate,Motorbike,19,21,40
+LG1079,Egbeda,Ikotun,6.4,Morning off-peak,Light,Car,21,19,40
+LG1080,Lekki Phase 1,Ajah,19.7,Evening rush,Heavy,Motorbike,88,17,105
+LG1081,Ojodu Berger,Ikeja,8.8,Evening rush,Heavy,Motorbike,36,18,54
+LG1082,Lekki Phase 1,Victoria Island,14.3,Late night,Light,Car,43,14,57
+LG1083,Apapa,Lagos Island,10.1,Midday,Moderate,Car,48,15,63
+LG1084,Ikeja,Allen Avenue,3.0,Evening rush,Heavy,Car,21,24,45
+LG1085,Festac,Satellite Town,7.0,Late night,Light,Motorbike,13,19,32
+LG1086,Festac,Satellite Town,7.7,Evening rush,Heavy,Car,49,23,72
+LG1087,Magodo,Ikeja,9.0,Late night,Light,Motorbike,14,16,30
+LG1088,Yaba,Surulere,6.7,Late night,Light,Car,21,24,45
+LG1089,Ikorodu,Ojota,21.4,Late night,Light,Motorbike,38,19,57
+LG1090,Festac,Satellite Town,7.5,Late night,Light,Car,19,11,30
+LG1091,Ikeja,Ogba,6.0,Midday,Moderate,Motorbike,18,19,37
+LG1092,Festac,Satellite Town,7.5,Late night,Light,Car,21,15,36
+LG1093,Apapa,Lagos Island,10.1,Morning off-peak,Light,Motorbike,22,22,44
+LG1094,Isolo,Oshodi,7.2,Evening rush,Heavy,Motorbike,28,24,52
+LG1095,Ojodu Berger,Ikeja,8.6,Late night,Light,Car,25,25,50
+LG1096,Gbagada,Yaba,8.9,Midday,Moderate,Car,40,13,53
+LG1097,Ikeja,Agege,13.0,Morning off-peak,Light,Motorbike,25,18,43
+LG1098,Yaba,Surulere,6.7,Midday,Moderate,Motorbike,19,11,30
+LG1099,Egbeda,Ikotun,5.6,Midday,Moderate,Motorbike,16,15,31
+LG1100,Ikota,Chevron,5.6,Evening rush,Heavy,Motorbike,22,25,47
+LG1101,Gbagada,Yaba,7.8,Evening rush,Heavy,Motorbike,36,15,51
+LG1102,Surulere,Yaba,6.8,Evening rush,Heavy,Motorbike,30,14,44
+LG1103,Surulere,Mushin,4.8,Morning off-peak,Light,Car,18,15,33
+LG1104,Surulere,Yaba,7.1,Evening rush,Heavy,Motorbike,32,15,47
+LG1105,Ikeja,Agege,12.9,Late night,Light,Car,36,19,55
+LG1106,Maryland,Ojota,4.8,Morning off-peak,Light,Motorbike,11,10,21
+LG1107,Magodo,Ikeja,9.0,Evening rush,Heavy,Motorbike,40,17,57
+LG1108,Ikota,Chevron,6.4,Evening rush,Heavy,Car,47,15,62
+LG1109,Gbagada,Yaba,8.6,Midday,Moderate,Motorbike,21,22,43
+LG1110,Yaba,Ikeja,10.8,Morning off-peak,Light,Car,42,19,61
+LG1111,Ikeja,Allen Avenue,2.8,Midday,Moderate,Motorbike,7,20,27
+LG1112,Ikeja,Agege,12.6,Evening rush,Heavy,Car,82,18,100
+LG1113,Magodo,Ikeja,9.3,Evening rush,Heavy,Motorbike,42,19,61
+LG1114,Egbeda,Ikotun,6.0,Evening rush,Heavy,Car,37,23,60
+LG1115,Ikeja,Ogba,5.8,Evening rush,Heavy,Motorbike,25,23,48
+LG1116,Yaba,Surulere,6.7,Morning off-peak,Light,Motorbike,16,15,31
+LG1117,Victoria Island,Lekki Phase 1,14.0,Late night,Light,Motorbike,26,14,40
+LG1118,Yaba,Surulere,7.2,Morning off-peak,Light,Motorbike,18,24,42
+LG1119,Lekki Phase 1,Victoria Island,13.3,Morning off-peak,Light,Motorbike,29,12,41
+LG1120,Ketu,Ojota,5.6,Morning off-peak,Light,Motorbike,11,13,24
+LG1121,Badagry,Festac,26.1,Late night,Light,Motorbike,46,17,63
+LG1122,Maryland,Ojota,4.9,Midday,Moderate,Motorbike,14,12,26
+LG1123,Oshodi,Ikeja,7.7,Morning off-peak,Light,Motorbike,16,12,28
+LG1124,Oshodi,Ikeja,7.8,Evening rush,Heavy,Motorbike,30,10,40
+LG1125,Ikeja GRA,Maryland,5.0,Midday,Moderate,Car,23,15,38
+LG1126,Chevron,Lekki Phase 1,7.7,Evening rush,Heavy,Motorbike,32,16,48
+LG1127,Ketu,Ojota,5.2,Midday,Moderate,Motorbike,14,18,32
+LG1128,Festac,Satellite Town,7.1,Late night,Light,Motorbike,12,12,24
+LG1129,Ojodu Berger,Ikeja,8.3,Late night,Light,Car,22,14,36
+LG1130,Lekki Phase 1,Victoria Island,12.9,Morning off-peak,Light,Motorbike,29,12,41
+LG1131,Yaba,Surulere,6.5,Evening rush,Heavy,Motorbike,29,21,50
+LG1132,Alausa,Ikeja,4.0,Late night,Light,Car,12,18,30
+LG1133,Ajah,Abraham Adesanya,5.3,Evening rush,Heavy,Motorbike,21,11,32
+LG1134,Magodo,Ikeja,8.8,Evening rush,Heavy,Motorbike,35,17,52
+LG1135,Ikorodu,Ojota,22.2,Midday,Moderate,Motorbike,65,12,77
+LG1136,Ojodu Berger,Ikeja,8.5,Morning off-peak,Light,Motorbike,21,24,45
+LG1137,Badagry,Festac,27.0,Evening rush,Heavy,Motorbike,105,13,118
+LG1138,Ikeja,Allen Avenue,3.0,Morning off-peak,Light,Motorbike,6,25,31
+LG1139,Ikeja,Agege,13.4,Morning off-peak,Light,Motorbike,30,14,44
+LG1140,Isolo,Oshodi,6.7,Late night,Light,Motorbike,12,10,22
+LG1141,Ajah,Sangotedo,6.5,Morning off-peak,Light,Motorbike,16,10,26
+LG1142,Badagry,Festac,27.2,Late night,Light,Motorbike,44,19,63
+LG1143,Maryland,Ojota,4.8,Morning off-peak,Light,Car,18,22,40
+LG1144,Lekki Phase 1,Ajah,16.8,Late night,Light,Motorbike,32,15,47
+LG1145,Chevron,Lekki Phase 1,7.5,Morning off-peak,Light,Motorbike,15,25,40
+LG1146,Egbeda,Ikotun,5.7,Midday,Moderate,Motorbike,17,19,36
+LG1147,Ikota,Chevron,5.8,Midday,Moderate,Motorbike,15,16,31
+LG1148,Ikeja,Agege,12.3,Evening rush,Heavy,Motorbike,50,12,62
+LG1149,Magodo,Ikeja,9.3,Evening rush,Heavy,Motorbike,37,22,59
+LG1150,Victoria Island,Ikoyi,5.1,Morning off-peak,Light,Motorbike,10,16,26
+LG1151,Victoria Island,Ikoyi,5.9,Midday,Moderate,Motorbike,17,19,36
+LG1152,Maryland,Ojota,4.9,Evening rush,Heavy,Motorbike,21,20,41
+LG1153,Yaba,Ikeja,12.2,Morning off-peak,Light,Motorbike,27,24,51
+LG1154,Apapa,Lagos Island,10.2,Evening rush,Heavy,Motorbike,39,20,59
+LG1155,Magodo,Ikeja,9.8,Evening rush,Heavy,Motorbike,42,25,67
+LG1156,Gbagada,Yaba,8.3,Evening rush,Heavy,Motorbike,38,19,57
+LG1157,Yaba,Ikeja,10.2,Evening rush,Heavy,Motorbike,42,12,54
+LG1158,Ajah,Abraham Adesanya,5.6,Evening rush,Heavy,Car,35,20,55
+LG1159,Lekki Phase 1,Ajah,19.2,Midday,Moderate,Motorbike,51,16,67
+LG1160,Gbagada,Yaba,7.4,Evening rush,Heavy,Motorbike,30,22,52
+LG1161,Ketu,Ojota,5.7,Evening rush,Heavy,Motorbike,21,16,37
+LG1162,Surulere,Yaba,6.2,Midday,Moderate,Motorbike,15,22,37
+LG1163,Ajah,Abraham Adesanya,5.2,Evening rush,Heavy,Motorbike,24,18,42
+LG1164,Isolo,Oshodi,7.7,Morning off-peak,Light,Car,29,19,48
+LG1165,Yaba,Ikeja,11.3,Midday,Moderate,Motorbike,30,14,44
+LG1166,Apapa,Lagos Island,9.8,Evening rush,Heavy,Motorbike,46,10,56
+LG1167,Alausa,Ikeja,3.9,Evening rush,Heavy,Motorbike,15,11,26
+LG1168,Surulere,Mushin,5.1,Evening rush,Heavy,Car,35,14,49
+LG1169,Surulere,Yaba,7.0,Midday,Moderate,Motorbike,17,16,33
+LG1170,Yaba,Surulere,6.6,Evening rush,Heavy,Car,44,10,54
+LG1171,Ikorodu,Ojota,23.4,Evening rush,Heavy,Motorbike,101,15,116
+LG1172,Surulere,Mushin,5.6,Late night,Light,Motorbike,9,10,19
+LG1173,Ikeja GRA,Maryland,4.9,Evening rush,Heavy,Motorbike,21,21,42
+LG1174,Alausa,Ikeja,4.3,Midday,Moderate,Motorbike,13,11,24
+LG1175,Ikeja,Agege,12.4,Midday,Moderate,Car,57,18,75
+LG1176,Maryland,Ojota,4.6,Midday,Moderate,Motorbike,13,18,31
+LG1177,Victoria Island,Lekki Phase 1,15.2,Evening rush,Heavy,Car,90,18,108
+LG1178,Magodo,Ikeja,8.6,Evening rush,Heavy,Car,63,15,78
+LG1179,Magodo,Ikeja,8.8,Midday,Moderate,Motorbike,22,18,40
+LG1180,Ketu,Ojota,5.9,Morning off-peak,Light,Motorbike,13,25,38
+LG1181,Ajah,Abraham Adesanya,5.3,Morning off-peak,Light,Motorbike,12,11,23
+LG1182,Egbeda,Ikotun,6.2,Evening rush,Heavy,Car,41,13,54
+LG1183,Egbeda,Ikotun,6.7,Evening rush,Heavy,Motorbike,27,16,43
+LG1184,Lekki Phase 1,Victoria Island,13.1,Late night,Light,Car,40,22,62
+LG1185,Gbagada,Yaba,8.9,Evening rush,Heavy,Car,56,12,68
+LG1186,Maryland,Ojota,4.2,Morning off-peak,Light,Motorbike,9,18,27
+LG1187,Ikota,Chevron,5.9,Morning off-peak,Light,Motorbike,13,23,36
+LG1188,Badagry,Festac,24.6,Evening rush,Heavy,Motorbike,113,25,138
+LG1189,Ketu,Ojota,5.8,Morning off-peak,Light,Motorbike,13,15,28
+LG1190,Banana Island,Ikoyi,4.2,Midday,Moderate,Motorbike,12,24,36
+LG1191,Lekki Phase 1,Ajah,18.3,Late night,Light,Car,51,13,64
+LG1192,Surulere,Yaba,6.6,Midday,Moderate,Car,28,11,39
+LG1193,Festac,Satellite Town,6.6,Evening rush,Heavy,Car,45,10,55
+LG1194,Ajah,Sangotedo,5.7,Evening rush,Heavy,Motorbike,22,18,40
+LG1195,Yaba,Ikeja,10.9,Late night,Light,Car,33,11,44
+LG1196,Festac,Satellite Town,6.7,Evening rush,Heavy,Motorbike,28,10,38
+LG1197,Maryland,Ojota,4.6,Midday,Moderate,Car,20,20,40
+LG1198,Oshodi,Ikeja,7.8,Evening rush,Heavy,Motorbike,33,11,44
+LG1199,Ikorodu,Ojota,23.8,Midday,Moderate,Car,112,21,133
+LG1200,Ikeja,Agege,11.5,Evening rush,Heavy,Motorbike,46,25,71
+LG1201,Alausa,Ikeja,3.7,Morning off-peak,Light,Motorbike,7,13,20
+LG1202,Yaba,Ikeja,12.2,Evening rush,Heavy,Car,86,10,96
+LG1203,Maryland,Ojota,4.5,Midday,Moderate,Motorbike,12,20,32
+LG1204,Apapa,Lagos Island,10.0,Evening rush,Heavy,Motorbike,40,12,52
+LG1205,Victoria Island,Ikoyi,5.8,Morning off-peak,Light,Motorbike,12,21,33
+LG1206,Ojodu Berger,Ikeja,9.8,Late night,Light,Car,25,14,39
+LG1207,Apapa,Lagos Island,10.8,Midday,Moderate,Car,42,20,62
+LG1208,Ajah,Abraham Adesanya,4.8,Midday,Moderate,Motorbike,12,10,22
+LG1209,Ikeja,Ogba,5.7,Midday,Moderate,Motorbike,14,14,28
+LG1210,Ikeja,Allen Avenue,3.2,Evening rush,Heavy,Motorbike,15,11,26
+LG1211,Oshodi,Ikeja,7.8,Late night,Light,Car,20,15,35
+LG1212,Yaba,Surulere,6.8,Evening rush,Heavy,Motorbike,28,14,42
+LG1213,Magodo,Ikeja,8.7,Midday,Moderate,Motorbike,23,16,39
+LG1214,Ikota,Chevron,6.7,Late night,Light,Motorbike,10,16,26
+LG1215,Ikeja,Agege,13.4,Evening rush,Heavy,Motorbike,57,11,68
+LG1216,Maryland,Ojota,4.2,Morning off-peak,Light,Car,15,12,27
+LG1217,Victoria Island,Ikoyi,5.2,Morning off-peak,Light,Motorbike,10,10,20
+LG1218,Chevron,Lekki Phase 1,7.6,Evening rush,Heavy,Car,47,22,69
+LG1219,Ikeja,Ogba,6.0,Midday,Moderate,Motorbike,16,12,28
+LG1220,Surulere,Yaba,6.2,Midday,Moderate,Car,28,16,44
+LG1221,Festac,Satellite Town,6.5,Evening rush,Heavy,Motorbike,25,24,49
+LG1222,Ajah,Sangotedo,5.8,Evening rush,Heavy,Motorbike,22,15,37
+LG1223,Oniru,Victoria Island,5.4,Evening rush,Heavy,Motorbike,21,23,44
+LG1224,Lekki Phase 1,Victoria Island,14.5,Late night,Light,Motorbike,27,16,43
+LG1225,Yaba,Ikeja,11.6,Midday,Moderate,Motorbike,33,18,51
+LG1226,Ikota,Chevron,5.7,Evening rush,Heavy,Car,39,25,64
+LG1227,Oshodi,Ikeja,8.6,Evening rush,Heavy,Motorbike,33,12,45
+LG1228,Gbagada,Yaba,8.3,Late night,Light,Motorbike,15,23,38
+LG1229,Ikeja,Allen Avenue,3.2,Midday,Moderate,Motorbike,8,11,19
+LG1230,Lekki Phase 1,Victoria Island,14.6,Evening rush,Heavy,Motorbike,59,14,73
+LG1231,Oniru,Victoria Island,4.9,Late night,Light,Car,13,17,30
+LG1232,Ikorodu,Ojota,23.2,Midday,Moderate,Motorbike,65,25,90
+LG1233,Surulere,Mushin,5.1,Evening rush,Heavy,Motorbike,23,15,38
+LG1234,Ikorodu,Ojota,24.3,Midday,Moderate,Motorbike,66,10,76
+LG1235,Ketu,Ojota,5.1,Late night,Light,Car,15,18,33
+LG1236,Victoria Island,Ikoyi,5.2,Evening rush,Heavy,Car,36,21,57
+LG1237,Festac,Satellite Town,6.7,Morning off-peak,Light,Motorbike,15,23,38
+LG1238,Victoria Island,Lekki Phase 1,15.8,Late night,Light,Motorbike,28,25,53
+LG1239,Yaba,Surulere,6.8,Midday,Moderate,Car,31,17,48
+LG1240,Surulere,Yaba,6.4,Evening rush,Heavy,Motorbike,30,15,45
+LG1241,Oshodi,Ikeja,8.5,Late night,Light,Motorbike,14,25,39
+LG1242,Ikeja GRA,Maryland,4.9,Midday,Moderate,Motorbike,15,11,26
+LG1243,Maryland,Ojota,4.3,Morning off-peak,Light,Motorbike,10,14,24
+LG1244,Ikorodu,Ojota,22.7,Late night,Light,Car,58,12,70
+LG1245,Ikeja,Agege,12.9,Morning off-peak,Light,Car,50,12,62
+LG1246,Egbeda,Ikotun,5.8,Midday,Moderate,Motorbike,16,20,36
+LG1247,Badagry,Festac,27.5,Evening rush,Heavy,Motorbike,113,17,130
+LG1248,Ikoyi,Lagos Island,6.0,Midday,Moderate,Car,28,21,49
+LG1249,Lekki Phase 1,Victoria Island,14.6,Morning off-peak,Light,Motorbike,33,10,43
+LG1250,Ikota,Chevron,6.3,Midday,Moderate,Motorbike,16,12,28
+LG1251,Ikota,Chevron,6.2,Evening rush,Heavy,Motorbike,24,12,36
+LG1252,Oshodi,Ikeja,8.2,Midday,Moderate,Motorbike,21,22,43
+LG1253,Surulere,Yaba,6.9,Evening rush,Heavy,Motorbike,29,16,45
+LG1254,Isolo,Oshodi,7.2,Late night,Light,Car,19,20,39
+LG1255,Ajah,Abraham Adesanya,4.8,Midday,Moderate,Motorbike,13,21,34
+LG1256,Egbeda,Ikotun,6.6,Evening rush,Heavy,Motorbike,31,12,43
+LG1257,Ikeja GRA,Maryland,5.1,Late night,Light,Motorbike,10,24,34
+LG1258,Ikeja GRA,Maryland,5.5,Evening rush,Heavy,Motorbike,21,19,40
+LG1259,Ojodu Berger,Ikeja,8.9,Morning off-peak,Light,Motorbike,19,22,41
+LG1260,Ikeja GRA,Maryland,4.8,Late night,Light,Motorbike,8,15,23

@@ -1,0 +1,237 @@
+{
+  "best_model": "Random Forest",
+  "use_prep_time": false,
+  "features": [
+    "distance_km",
+    "traffic",
+    "time_of_day",
+    "vehicle",
+    "pickup_area",
+    "dropoff_area"
+  ],
+  "pickup_areas": [
+    "Ajah",
+    "Alausa",
+    "Apapa",
+    "Badagry",
+    "Banana Island",
+    "Chevron",
+    "Egbeda",
+    "Festac",
+    "Gbagada",
+    "Ikeja",
+    "Ikeja GRA",
+    "Ikorodu",
+    "Ikota",
+    "Ikoyi",
+    "Isolo",
+    "Ketu",
+    "Lekki Phase 1",
+    "Magodo",
+    "Maryland",
+    "Ojodu Berger",
+    "Oniru",
+    "Oshodi",
+    "Surulere",
+    "Victoria Island",
+    "Yaba"
+  ],
+  "dropoff_areas": [
+    "Abraham Adesanya",
+    "Agege",
+    "Ajah",
+    "Allen Avenue",
+    "Chevron",
+    "Festac",
+    "Ikeja",
+    "Ikotun",
+    "Ikoyi",
+    "Lagos Island",
+    "Lekki Phase 1",
+    "Maryland",
+    "Mushin",
+    "Ogba",
+    "Ojota",
+    "Oshodi",
+    "Sangotedo",
+    "Satellite Town",
+    "Surulere",
+    "Victoria Island",
+    "Yaba"
+  ],
+  "vehicles": [
+    "Car",
+    "Motorbike"
+  ],
+  "time_of_day_traffic": {
+    "Evening rush": "Heavy",
+    "Late night": "Light",
+    "Midday": "Moderate",
+    "Morning off-peak": "Light"
+  },
+  "routes": {
+    "Ajah|Abraham Adesanya": {
+      "km": 5.2,
+      "orders": 6
+    },
+    "Ajah|Sangotedo": {
+      "km": 6.1,
+      "orders": 8
+    },
+    "Alausa|Ikeja": {
+      "km": 4.0,
+      "orders": 4
+    },
+    "Apapa|Lagos Island": {
+      "km": 10.1,
+      "orders": 11
+    },
+    "Badagry|Festac": {
+      "km": 26.4,
+      "orders": 6
+    },
+    "Banana Island|Ikoyi": {
+      "km": 4.2,
+      "orders": 2
+    },
+    "Chevron|Lekki Phase 1": {
+      "km": 7.3,
+      "orders": 5
+    },
+    "Egbeda|Ikotun": {
+      "km": 6.1,
+      "orders": 11
+    },
+    "Festac|Satellite Town": {
+      "km": 7.1,
+      "orders": 14
+    },
+    "Gbagada|Yaba": {
+      "km": 8.3,
+      "orders": 10
+    },
+    "Ikeja|Agege": {
+      "km": 12.7,
+      "orders": 9
+    },
+    "Ikeja|Allen Avenue": {
+      "km": 3.0,
+      "orders": 6
+    },
+    "Ikeja|Ogba": {
+      "km": 6.0,
+      "orders": 7
+    },
+    "Ikeja GRA|Maryland": {
+      "km": 5.0,
+      "orders": 12
+    },
+    "Ikorodu|Ojota": {
+      "km": 23.3,
+      "orders": 9
+    },
+    "Ikota|Chevron": {
+      "km": 6.1,
+      "orders": 8
+    },
+    "Ikoyi|Lagos Island": {
+      "km": 6.2,
+      "orders": 5
+    },
+    "Isolo|Oshodi": {
+      "km": 7.3,
+      "orders": 5
+    },
+    "Ketu|Ojota": {
+      "km": 5.5,
+      "orders": 6
+    },
+    "Lekki Phase 1|Ajah": {
+      "km": 18.5,
+      "orders": 5
+    },
+    "Lekki Phase 1|Victoria Island": {
+      "km": 13.7,
+      "orders": 11
+    },
+    "Magodo|Ikeja": {
+      "km": 9.1,
+      "orders": 10
+    },
+    "Maryland|Ojota": {
+      "km": 4.5,
+      "orders": 17
+    },
+    "Ojodu Berger|Ikeja": {
+      "km": 9.0,
+      "orders": 7
+    },
+    "Oniru|Victoria Island": {
+      "km": 5.2,
+      "orders": 2
+    },
+    "Oshodi|Ikeja": {
+      "km": 8.0,
+      "orders": 11
+    },
+    "Surulere|Mushin": {
+      "km": 5.2,
+      "orders": 9
+    },
+    "Surulere|Yaba": {
+      "km": 6.7,
+      "orders": 8
+    },
+    "Victoria Island|Ikoyi": {
+      "km": 5.6,
+      "orders": 10
+    },
+    "Victoria Island|Lekki Phase 1": {
+      "km": 15.1,
+      "orders": 5
+    },
+    "Yaba|Ikeja": {
+      "km": 11.4,
+      "orders": 9
+    },
+    "Yaba|Surulere": {
+      "km": 6.8,
+      "orders": 12
+    }
+  },
+  "distance_range_km": [
+    2.8,
+    27.5
+  ],
+  "prep_default_min": 17,
+  "error_band_min": 8.3,
+  "n_rows": 260,
+  "n_train": 208,
+  "n_test": 52,
+  "results": {
+    "Linear Regression": {
+      "cv_mae": 6.84,
+      "train_mae": 5.49,
+      "test_mae": 5.38,
+      "test_rmse": 6.97,
+      "test_r2": 0.847,
+      "train_r2": 0.869
+    },
+    "Decision Tree": {
+      "cv_mae": 7.65,
+      "train_mae": 0.29,
+      "test_mae": 5.49,
+      "test_rmse": 7.06,
+      "test_r2": 0.843,
+      "train_r2": 0.997
+    },
+    "Random Forest": {
+      "cv_mae": 6.2,
+      "train_mae": 2.29,
+      "test_mae": 5.39,
+      "test_rmse": 7.22,
+      "test_r2": 0.836,
+      "train_r2": 0.978
+    }
+  }
+}

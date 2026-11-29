@@ -12,14 +12,14 @@ Owner: Review & Completion Checker. Tick a row only after opening the file and c
 | Dataset Collection | Source notes | `dataset/source.md` | [x ] | |
 | Data Preprocessing | Cleaning code | `src/preprocessing.py` | [x ] | |
 | Data Preprocessing | Cleaning notebook | `notebooks/data_cleaning.ipynb` | [ x] | |
-| Algorithm Selection | Comparison | `documentation/algorithm_selection.md` | [ ] | |
+| Algorithm Selection | Comparison | `documentation/algorithm_selection.md` | [x ] | |
 | Main Developer | Training code | `src/train_model.py` | [x ] | |
 | Main Developer | Prediction code | `src/prediction.py` | [x ] | |
 | Main Developer | Saved model | `models/model.pkl` | [x ] | |
 | Main Developer | App | `frontend/app.py` | [x ] | |
 | Code Assembler | Runs from a clean copy | `README.md`, `requirements.txt` | [x ] | |
 | Model Testing | Evaluation notebook | `notebooks/model_evaluation.ipynb` | [x ] | |
-| Model Testing | Results | `documentation/testing_results.md` | [ ] | |
-| Documentation | Final report | `documentation/final_report.docx` | [ ] | |
-| Presenter | Slides | `presentation/presentation.pptx` | [ ] | |
-| Presenter | Speaker notes | `presentation/presentation_notes.docx` | [ ] | |
+| Model Testing | Results | `documentation/testing_results.md` | [x ] | |
+| Documentation | Final report | `documentation/final_report.docx` | [ x] | |
+| Presenter | Slides | `presentation/presentation.pptx` | [x ] | |
+| Presenter | Speaker notes | `presentation/presentation_notes.docx` | [x ] | |
